@@ -1,0 +1,15 @@
+{
+  "name": "background-job-a7",
+  "version": "1.0.0",
+  "description": "FlyRank A7 - background jobs with Inngest",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "inngest": "^3.22.0"
+  }
+}
